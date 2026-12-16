@@ -229,11 +229,11 @@ table.t td.m{font-family:var(--mono);font-size:13.5px;color:var(--dark);font-wei
     <p class="sub" style="max-width:54ch;font-size:26px">Набір інструментів, з яким Claude робить QA по задачі: пише тест-кейси в testomat, перевіряє їх на живому store, збирає регресію і готує звіти. Вирішує і публікує людина 😎</p>
   </div>
   <div class="kpi">
-    <div><div class="big" data-count="413">0</div><p>кейсів у testomat</p></div>
-    <div><div class="big" data-count="1189">0</div><p>перевірок за один прогін</p></div>
-    <div><div class="big" data-count="332">0</div><p>збережених змін у kit за 8 тижнів</p></div>
+    <div><div class="big" data-count="2259">0</div><p>кейсів у testomat</p></div>
+    <div><div class="big" data-count="266">0</div><p>тестових товарів у реєстрі</p></div>
+    <div><div class="big" data-count="966">0</div><p>збережених змін у kit з серпня</p></div>
   </div>
-  <div class="foot"><span>betterme-dev/shopify-testomat-agent · v3.0.1</span><span style="font-family:var(--mono)">← → · N нотатки · F екран</span></div>
+  <div class="foot"><span>betterme-dev/shopify-testomat-agent · v13.2.0</span><span style="font-family:var(--mono)">← → · N нотатки · F екран</span></div>
 </section>
 
 <!-- 2 KIT NOT SKILL -->
@@ -241,12 +241,12 @@ table.t td.m{font-family:var(--mono);font-size:13.5px;color:var(--dark);font-wei
   <div class="head"><div><p class="eyebrow">Головне</p><h2>Це kit, а не скіл 🧰</h2></div><div class="aside">клікни на шар</div></div>
   <div class="body cols w2">
     <div class="layers" id="layers">
-      <button class="ly"><span class="k">Інструкція</span><b>що робити і в якому порядку</b><span class="d">Текст для Claude, SKILL.md, 1579 рядків. Тонкий шар зверху, а не фундамент.</span></button>
+      <button class="ly"><span class="k">Інструкція</span><b>що робити і в якому порядку</b><span class="d">Текст для Claude, SKILL.md, близько 2 900 рядків. Тонкий шар зверху, а не фундамент.</span></button>
       <button class="ly"><span class="k">Правила</span><b>як ми пишемо кейси</b><span class="d">Назви, номери, позначки, мова. Програма перевіряє їх перед кожним збереженням змін.</span></button>
-      <button class="ly"><span class="k">Хуки</span><b>2 автоматичні кроки</b><span class="d">На старті сесії - перечитати, що недороблено. Перед «готово» - перевірити, чи справді все.</span></button>
+      <button class="ly"><span class="k">Хуки</span><b>4 автоматичні кроки</b><span class="d">На старті - підтягнути свіжий kit. Тримати список задачі і не дати сказати «готово» раніше часу. Не пустити запис повз правила. Запропонувати передати довгу сесію.</span></button>
       <button class="ly"><span class="k">Пам’ять</span><b>записник між чатами</b><span class="d">Де ми, що зроблено, що лишилось. Не зникає, коли закриваєш чат.</span></button>
       <button class="ly"><span class="k">Ядро</span><b>спільні інструменти</b><span class="d">Вирішує, в яку папку класти кейс, говорить з testomat, читає сторінки store.</span></button>
-      <button class="ly"><span class="k">Скрипти</span><b>38 програм на Python</b><span class="d">Роблять точну роботу: записують, проганяють, рахують, перевіряють. Однаково щоразу.</span></button>
+      <button class="ly"><span class="k">Скрипти</span><b>76 програм на Python</b><span class="d">Роблять точну роботу: записують, проганяють, рахують, перевіряють. Однаково щоразу.</span></button>
     </div>
     <div style="display:grid;gap:14px;align-content:start">
       <div class="grid2">
@@ -264,14 +264,14 @@ table.t td.m{font-family:var(--mono);font-size:13.5px;color:var(--dark);font-wei
 <section class="slide alt" data-notes="Вісім робіт. Клікаю на плитку і кажу одним реченням, що це дає мені щодня. Далі покажу всі вісім на одній живій задачі.">
   <div class="head"><div><p class="eyebrow">Що вміє</p><h2>Вісім робіт, які kit робить за мене 💪</h2><p class="lead">Кожну запускаю одним реченням у чаті, без жодних команд. Тицяй на плитку - там пояснення 👇</p></div><div class="aside">клікни на плитку</div></div>
   <div class="body abil">
-    <button class="ab"><span class="n">01</span><h3>Пише кейси в потрібну папку</h3><p>Задача або посилання - кейс у свою папку.</p><div class="more">Кажеш «заведи кейси на BMS-XXXX» - kit сам знає, в яку з 130 папок testomat їх класти, і перевіряє, що дублів нема.</div></button>
+    <button class="ab"><span class="n">01</span><h3>Пише кейси в потрібну папку</h3><p>Задача або посилання - кейс у свою папку.</p><div class="more">Кажеш «заведи кейси на BMS-XXXX» - kit сам знає, в яку з 131 папки testomat їх класти, і перевіряє, що дублів нема.</div></button>
     <button class="ab"><span class="n">02</span><h3>Перевіряє кейси на живому store</h3><p>Зійшлось · не зійшлось · не перевірялось.</p><div class="more">У кожної перевірки один із трьох результатів. Якщо не перевірялось - kit пише чому: наприклад, немає тестового товару або треба дивитись очима.</div></button>
-    <button class="ab"><span class="n">03</span><h3>Збирає регресію на реліз</h3><p>Список задач - два прогони в testomat.</p><div class="more">Бере кейси задач релізу і їхніх сусідів. Окремо каже, під яку задачу кейсів ще нема - їх треба дописати.</div></button>
+    <button class="ab"><span class="n">03</span><h3>Регрес і приймання релізу</h3><p>«Регрес V…» і «приймання V…» - одною фразою.</p><div class="more">Задачі релізу бере з Jira сам. На develop - кейси задач, радіус із диффу коду і кор флоу. На проді - код доїхав плюс кор флоу. Звіт починається з того, що не покрито.</div></button>
     <button class="ab"><span class="n">04</span><h3>Готує три чернетки звітів</h3><p>Баг-репорт · коментар у задачу · звіт.</p><div class="more">У багу - конкретні числа: «відступ 8, має бути 6». Питання - окремим коментарем. Сам нічого не постить, публікую я.</div></button>
-    <button class="ab"><span class="n">05</span><h3>Пише інструкцію в Confluence</h3><p>Як працює, що заповнити, де видно.</p><div class="more">Howto по фічі для контент-команди, QA і продакту: що увімкнути, які поля заповнити в адмінці, де це видно на сайті.</div></button>
+    <button class="ab"><span class="n">05</span><h3>Оновлює документацію</h3><p>«Онови доку» після приймання.</p><div class="more">Знаходить чинний документ у Confluence або місце для нового, пише, як фіча працює, ставить мітки простору і лінкує задачу. Пише після «ок», чужу сторінку - після «ок» на неї.</div></button>
     <button class="ab"><span class="n">06</span><h3>Перевіряє доступність</h3><p>Клавіатура, скрінрідер, контраст.</p><div class="more">Accessibility: проходить сторінку клавішею Tab, дивиться, що прочитає скрінрідер, міряє контраст. У справжньому браузері.</div></button>
-    <button class="ab"><span class="n">07</span><h3>Звіряє верстку з Figma</h3><p>Цифри з макета проти сторінки.</p><div class="more">Бере з Figma точні розміри, відступи й кольори і порівнює зі сторінкою. Розбіжність - це число, а не «на око».</div></button>
-    <button class="ab"><span class="n">08</span><h3>Доводить задачу до кінця</h3><p>Не каже «готово», поки не готово.</p><div class="more">Розбиває задачу на пункти і веде список. Поки є незроблений пункт - закрити не дасть. Застряг - пише, що потрібно від людини.</div></button>
+    <button class="ab"><span class="n">07</span><h3>Фул чек проти Figma</h3><p>«Зроби фул чек BMS-XXXX».</p><div class="more">Повне приймання: усі джерела разом із коментарями у Figma, вісім ширин, стани, iOS Safari на симуляторі. Розбіжність - це число, а не «на око».</div></button>
+    <button class="ab"><span class="n">08</span><h3>Доводить задачу до кінця</h3><p>Не каже «готово», поки не готово.</p><div class="more">Розбиває задачу на пункти і веде список. Поки є незроблений пункт - закрити не дасть. Задачу з кодом вітрини не закриє без прив’язаних кейсів. Застряг - пише, що потрібно від людини.</div></button>
   </div>
   <div class="foot"><span>Testomat QA kit · BetterMe Store</span><span>03</span></div>
 </section>
@@ -311,23 +311,23 @@ table.t td.m{font-family:var(--mono);font-size:13.5px;color:var(--dark);font-wei
 
 <!-- 6 TREE NOW -->
 <section class="slide" data-notes="Стан на 25 вересня. 215 кейсів у компонентах - там зараз редизайн. Автотестів ще нема, але 118 кейсів уже позначені як кандидати. Числа рахує програма, а не людина.">
-  <div class="head"><div><p class="eyebrow">Дерево зараз</p><h2>413 кейсів уже в testomat 📦</h2><p class="lead">Найбільше - в компонентах дизайн-системи, бо редизайн зараз саме там. Порожньо тільки в експериментах - поки що 😉</p></div><div class="aside">знімок 25.09.2026</div></div>
+  <div class="head"><div><p class="eyebrow">Дерево зараз</p><h2>2 259 кейсів уже в testomat 📦</h2><p class="lead">Найбільше - в компонентах дизайн-системи і на сторінці товару. Порожньо тільки в експериментах - поки що 😉</p></div><div class="aside">знімок 26.11.2026</div></div>
   <div class="body cols w3">
     <div class="dbars">
-      <div class="db top"><span>16 Design System</span><div class="tr"><i data-w="100"></i></div><span class="v">215</span></div>
-      <div class="db top"><span>06 Landings</span><div class="tr"><i data-w="35.3"></i></div><span class="v">76</span></div>
-      <div class="db"><span>05 PDP</span><div class="tr"><i data-w="11.6"></i></div><span class="v">25</span></div>
-      <div class="db"><span>08 Checkout</span><div class="tr"><i data-w="10.7"></i></div><span class="v">23</span></div>
-      <div class="db"><span>07 Cart</span><div class="tr"><i data-w="9.3"></i></div><span class="v">20</span></div>
-      <div class="db"><span>15 Non-functional</span><div class="tr"><i data-w="7.4"></i></div><span class="v">16</span></div>
-      <div class="db"><span>03 Catalog</span><div class="tr"><i data-w="4.7"></i></div><span class="v">10</span></div>
-      <div class="db"><span>11 Markets</span><div class="tr"><i data-w="3.3"></i></div><span class="v">7</span></div>
-      <div class="db"><span>02 Home</span><div class="tr"><i data-w="2.8"></i></div><span class="v">6</span></div>
-      <div class="db"><span>01 · 04 · 14 · 09 · 10 · 12</span><div class="tr"><i data-w="1.4"></i></div><span class="v">15</span></div>
+      <div class="db top"><span>16 Design System</span><div class="tr"><i data-w="100"></i></div><span class="v">1134</span></div>
+      <div class="db top"><span>05 PDP</span><div class="tr"><i data-w="41.3"></i></div><span class="v">468</span></div>
+      <div class="db"><span>02 Home</span><div class="tr"><i data-w="13"></i></div><span class="v">147</span></div>
+      <div class="db"><span>03 Catalog</span><div class="tr"><i data-w="9.9"></i></div><span class="v">112</span></div>
+      <div class="db"><span>06 Landings</span><div class="tr"><i data-w="9.5"></i></div><span class="v">108</span></div>
+      <div class="db"><span>07 Cart</span><div class="tr"><i data-w="8.4"></i></div><span class="v">95</span></div>
+      <div class="db"><span>15 Non-functional</span><div class="tr"><i data-w="4.9"></i></div><span class="v">56</span></div>
+      <div class="db"><span>08 Checkout</span><div class="tr"><i data-w="4.5"></i></div><span class="v">51</span></div>
+      <div class="db"><span>04 Search</span><div class="tr"><i data-w="2.9"></i></div><span class="v">33</span></div>
+      <div class="db"><span>11 · 12 · 01 · 09 · 14 · 10</span><div class="tr"><i data-w="2.4"></i></div><span class="v">55</span></div>
       <div class="db"><span>13 Experiments</span><div class="tr"><i data-w="0"></i></div><span class="v">0</span></div>
     </div>
     <div style="display:grid;gap:14px;align-content:start">
-      <div class="card"><div class="l">Пріоритети</div><div style="display:flex;gap:8px;flex-wrap:wrap"><span class="pill">P0 <b>33</b></span><span class="pill">P1 <b>241</b></span><span class="pill">P2 <b>136</b></span><span class="pill">P3 <b>3</b></span></div></div>
+      <div class="card"><div class="l">Пріоритети</div><div style="display:flex;gap:8px;flex-wrap:wrap"><span class="pill">P0 <b>166</b></span><span class="pill">P1 <b>535</b></span><span class="pill">P2 <b>1527</b></span><span class="pill">P3 <b>31</b></span></div></div>
       <div class="card dk"><div class="l">Теги</div><div class="big">118 <small>готові до автоматизації</small></div><p>Автотестів на редизайн ще нема, тому @automated - нуль. 118 кейсів позначені як кандидати: це черга для автоматизатора. Ще @regression 393, @smoke 23.</p></div>
       <p style="margin:0;font-size:15px;color:var(--muted)">Ці числа kit рахує сам зі знімка testomat і кладе в один файл. Руками їх ніхто не переписує, тому вони не розходяться.</p>
     </div>
@@ -393,7 +393,7 @@ step 2: manual (needs human eyes)</div>
       <button class="an" data-p="id"><h4>Назва: дія → результат</h4><p>Номер, хто і що робить, стрілка, що має статись. Стрілка одна. «→ works» не можна.</p></button>
       <button class="an" data-p="src"><h4>Перший рядок - звідки кейс</h4><p>Номер задачі в Jira і номери вимог з ТЗ.</p></button>
       <button class="an" data-p="steps"><h4>У кожного кроку - Expected</h4><p>Що саме маєш побачити. «Перевірити, що все ок» не буває.</p></button>
-      <button class="an" data-p="pre"><h4>Замість товару - місце для нього</h4><p>Справжній товар - зі списку тестових товарів, 37 записів.</p></button>
+      <button class="an" data-p="pre"><h4>Замість товару - місце для нього</h4><p>Справжній товар kit підбирає сам: реєстр понад 260 записів, QA-колекція, живий каталог.</p></button>
       <button class="an" data-p="lbl"><h4>Позначки - тільки зі списку</h4><p>Шаблон, сценарій, шар. Kit ставить сам.</p></button>
       <button class="an" data-p="mc"><h4>Що перевірить програма</h4><p>Ці рядки виконує машина. Що треба очима - позначено для людини.</p></button>
     </div>
@@ -484,7 +484,7 @@ step 2: manual (needs human eyes)</div>
     <table class="t" style="align-self:start">
       <tr><th>Що пам’ятає</th><th>Зараз</th></tr>
       <tr><td>де ми зараз і що заблоковано</td><td>один файл</td></tr>
-      <tr><td>журнал усього зробленого</td><td>305 записів</td></tr>
+      <tr><td>журнал усього зробленого</td><td>понад 570 записів</td></tr>
       <tr><td>список пунктів по кожній задачі</td><td>5 відкритих задач</td></tr>
       <tr><td>що перевіряти в кожному кейсі</td><td>153 кейси, 896 перевірок</td></tr>
       <tr><td>звіти прогонів</td><td>19</td></tr>
@@ -602,15 +602,15 @@ step 2: manual (needs human eyes)</div>
 </section>
 
 <!-- 18 RELEASE -->
-<section class="slide" data-notes="Два прогони, бо два питання: до релізу - чи нічого не зламали, після - чи все доїхало на прод. Беремо кейси задач і їхніх сусідів: тих, що ділять ту саму частину сторінки, шаблон чи апку. Сусіди - тільки P0-P1.">
-  <div class="head"><div><p class="eyebrow">Регресія релізу</p><h2>Регресія на реліз: два прогони 🚀</h2><p class="lead">Даю список задач релізу - kit сам збирає, що прогнати до релізу і що після.</p></div><div class="aside">tm regress · tm release</div></div>
+<section class="slide" data-notes="Два питання: до релізу - чи нічого не зламали, після - чи все доїхало на прод. На develop беремо кейси задач, радіус із диффу коду і кор флоу. На проді - звірку, що код доїхав, і кор флоу.">
+  <div class="head"><div><p class="eyebrow">Регресія релізу</p><h2>Регрес і приймання релізу 🚀</h2><p class="lead">Кажу «регрес V6.154.0» до викатки і «приймання V6.154.0» після - задачі релізу kit бере з Jira сам.</p></div><div class="aside">tm gate --for dev · --for prod</div></div>
   <div class="body cols">
     <div style="display:grid;gap:14px;align-content:start">
       <div class="grid2">
-        <div class="card step"><div class="l">До релізу · прев’ю</div><h3>Чи не зламали</h3><p>кейси задач + радіус + свіжі за вікно</p></div>
-        <div class="card dk step"><div class="l">Після · прод</div><h3>Чи доїхало</h3><p>кейси задач + смоук поверхні</p></div>
+        <div class="card step"><div class="l">До релізу · develop</div><h3>Чи не зламали</h3><p>кейси задач + радіус із диффу + кор флоу</p></div>
+        <div class="card dk step"><div class="l">Після · прод</div><h3>Чи доїхало</h3><p>код задач доїхав + кор флоу</p></div>
       </div>
-      <p class="step" style="margin:0;font-size:16px;color:var(--muted);line-height:1.4"><b style="color:var(--dark);font-weight:600">Радіус - по лейблах, не по домену.</b> Сусідство - це спільний код: поверхня, шаблон, апка. Береться тільки P0-P1.</p>
+      <p class="step" style="margin:0;font-size:16px;color:var(--muted);line-height:1.4"><b style="color:var(--dark);font-weight:600">Радіус - із диффу коду, не по домену.</b> Файли PR дають поверхні, поверхні дають кейси P0-P1. Звіт починається з того, що не покрито.</p>
       <div class="card dk step"><h3>Що саме правили</h3><p>Кейси, прив’язані до задач релізу в Jira, або ті, що лежать саме в тому місці, яке правили. Задачі, під які кейсів нема, kit називає окремо - їх треба дописати.</p></div>
     </div>
     <div class="radius">
@@ -669,7 +669,7 @@ step 2: manual (needs human eyes)</div>
   <div class="head"><div><p class="eyebrow">Своє</p><h2>Свій скіл кладеш поруч - і працює 🧩</h2><p class="lead">Хочеш свій чеклист чи інструмент під свою зону? Кладеш у ту саму теку - і він користується всім, що вже є 🎁</p></div><div class="aside">.claude/skills/</div></div>
   <div class="body cols">
     <div style="display:grid;gap:14px;align-content:start">
-      <div class="card step"><div class="l">Так уже зроблено</div><h3>a11y-audit · redesign-component-qa</h3><p>Два окремі скіли. Не всередині основного промпта - поруч. Ті самі скрипти, той самий стан, той самий браузер.</p></div>
+      <div class="card step"><div class="l">Так уже зроблено</div><h3>a11y-audit · redesign-component-qa · requirements-review · backlog-bug-recheck</h3><p>Чотири окремі скіли. Не всередині основного промпта - поруч. Ті самі скрипти, той самий стан, той самий браузер.</p></div>
       <div class="card dk step"><h3>Що дістається безкоштовно</h3><p>Резолвер і дерево · раннер і фікстури · леджер і гейт · справжній браузер · lint · три форми звітів.</p></div>
     </div>
     <div style="display:grid;gap:14px;align-content:start">
@@ -684,7 +684,7 @@ step 2: manual (needs human eyes)</div>
 <section class="slide" data-notes="Найкорисніший слайд. Не робить принципово - шість пунктів. Не замінює QA: 425 з 896 перевірок - ручні назавжди. Вміє відмовлятись. І п’ять фраз.">
   <div class="head"><div><p class="eyebrow">Межі</p><h2>Чого kit не робить 🙅‍♀️</h2><p class="lead">Щоб не чекати від нього того, що має робити людина. Спойлер: людина все ще потрібна 😄</p></div><div class="aside">і це фіча</div></div>
   <div class="body" style="display:grid;grid-template-columns:5fr 4fr 5fr;gap:14px">
-    <div class="card"><h3>Принципово</h3><ul class="clean" style="gap:8px;font-size:15px"><li><b>Не створює сьюти.</b></li><li><b>Не заводить лейбли.</b> Це право однієї людини.</li><li><b>Не проходить гейти.</b> Їх проходить людина.</li><li><b>Не постить у Jira.</b></li><li><b>Не пише автотести.</b> Playwright - лінійка, не верстак.</li><li><b>Не чіпає стару тему.</b> У неї свій проєкт.</li></ul></div>
+    <div class="card"><h3>Принципово</h3><ul class="clean" style="gap:8px;font-size:15px"><li><b>Не створює сьюти.</b></li><li><b>Не заводить лейбли.</b> Це право однієї людини.</li><li><b>Не проходить гейти.</b> Їх проходить людина.</li><li><b>Не постить у Jira, Slack чи Confluence без «ок».</b></li><li><b>Не пише автотести.</b> Playwright - лінійка, не верстак.</li><li><b>Не чіпає стару тему.</b> У неї свій проєкт.</li></ul></div>
     <div style="display:grid;gap:14px;align-content:start">
       <div class="card dk"><div class="l">Не замінює QA</div><div class="big">425 <small>із 896</small></div><p>перевірок - ручні. І це назавжди. Половина роботи машинною не стає й не мусить.</p></div>
       <div class="card"><h3>Вміє відмовлятись</h3><p>Не знайшло місця - пропонує і зупиняє пункт. Не впевнене - утримується, не вгадує.</p></div>
@@ -766,7 +766,7 @@ step 2: manual (needs human eyes)</div>
   const groups=[
     [['write-cases','записує кейси в потрібну папку, дублів не пропускає'],['sync-case-tags','повертає теги, які testomat стирає при зміні назви'],['link-issues','прив’язує кейси до задач Jira'],['backup-project','робить копію проєкту і перевіряє, що вона справжня']],
     [['run-cases','проганяє кейси на живому store: зійшлось, не зійшлось, не перевірялось'],['verify-fixtures','перевіряє, що тестові товари досі такі, як треба'],['run-evals','міряє, як точно kit обирає папку для кейса']],
-    [['release-regression','з переліку задач робить два прогони в testomat'],['regression-scope','каже, чи є кейси під задачу'],['plan-preview','рахує, скільки кейсів у плані'],['ticket-truth','ловить «зробили інакше» в коментарях'],['task-ledger','веде список пунктів задачі і не дає закрити раніше часу']],
+    [['release-gate','«регрес V…» і «приймання V…»: задачі релізу з Jira, ран у testomat'],['regression-scope','каже, чи є кейси під задачу'],['plan-preview','рахує, скільки кейсів у плані'],['ticket-truth','ловить «зробили інакше» в коментарях'],['task-ledger','веде список пунктів задачі і не дає закрити раніше часу']],
     [['lint-conventions','перевіряє назви, номери і позначки перед кожним збереженням'],['render-status','рахує всі числа проєкту в один файл'],['publish-doc','вирішує, чи можна публікувати сторінку в Confluence']]
   ];
   const sgt=document.getElementById('sgtable');
@@ -825,5 +825,5 @@ step 2: manual (needs human eyes)</div>
 })();
 </script>
 
-<div data-stamp="1" hidden><small>оновлено 16 грудня 2026 · версія 13.2.0</small></div>
+<div data-stamp="1" hidden><small>оновлено 16 грудня 2026 · версія 13.2.1</small></div>
 </body></html>
